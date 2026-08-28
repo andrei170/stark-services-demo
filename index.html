@@ -120,24 +120,26 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 :root{--deep:#14170f;--deep2:#242a1b;--acc:#7a8c3f;--acc2:#c2d47a}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 @media(max-width:760px){.steps{grid-template-columns:1fr}}
-.step{background:var(--deep2);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:22px}
+.step{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:14px;padding:22px}
 .step .n{width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
 .step h3{margin:0 0 7px;font-size:17px}
 .step p{margin:0;font-size:14.5px;color:var(--mut)}
 .ladder{display:grid;gap:10px;max-width:760px;margin:0 auto}
-.rung{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center;background:var(--deep2);
- border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:15px 18px}
-.rung .r{width:38px;height:38px;border-radius:9px;background:rgba(122,140,63,.22);color:var(--acc2);
+.rung{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center;background:var(--panel);
+ border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:12px;padding:15px 18px;
+ transition:.15s}
+.rung:hover{border-color:var(--acc);box-shadow:0 8px 22px rgba(0,0,0,.07)}
+.rung .r{width:38px;height:38px;border-radius:9px;background:var(--acc);color:#fff;
  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
-.rung b{display:block;margin-bottom:2px}
+.rung b{display:block;margin-bottom:2px;color:var(--ink);font-size:15.5px}
 .rung span{font-size:14px;color:var(--mut)}
 .stick{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;background:var(--acc);text-align:center;
  padding:13px;font-weight:800;color:#fff;text-decoration:none}
 @media(max-width:760px){.stick{display:block}footer{padding-bottom:78px}}
-.notebox{max-width:900px;margin:0 auto 34px;background:#241c0c;border:1px solid #6b5220;border-radius:14px;padding:20px 24px}
-.notebox .nl{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#e0b458;font-weight:800;margin-bottom:8px}
-.notebox p{font-size:14.5px;color:var(--mut);margin:0}
-.notebox b{color:#f0d79a}
+.notebox{max-width:900px;margin:0 auto 34px;background:#fdf7e7;border:1px solid #e0c479;border-radius:14px;padding:20px 24px}
+.notebox .nl{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:#8a6a1c;font-weight:800;margin-bottom:8px}
+.notebox p{font-size:14.5px;color:#4a4231;margin:0}
+.notebox b{color:#241c0c}
 </style>
 
 <div class="demobar">CONCEPT DEMONSTRATION &mdash; built by <b>AG1 Consulting</b> for Josh Hildebrandt &middot; not a live page</div>
