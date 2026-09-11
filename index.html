@@ -67,7 +67,8 @@ section{padding:58px 0}
 .band{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:17px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}
-.ctop{height:100px;position:relative;background:linear-gradient(140deg,var(--deep),var(--deep2))}
+.ctop{height:190px;position:relative;background:linear-gradient(140deg,var(--deep),var(--deep2))}
+@media(max-width:700px){.ctop{height:160px}}
 .ctop::after{content:"";position:absolute;inset:0;opacity:.24;background:repeating-linear-gradient(78deg,transparent 0 15px,rgba(255,255,255,.5) 15px 16px)}
 .cbody{padding:17px}.cbody h3{font-size:18px;margin-bottom:6px}
 .cbody p{font-size:14.5px;color:var(--mut)}
@@ -115,6 +116,11 @@ footer a{color:#87929d;text-decoration:none;display:block;margin-bottom:6px}
 footer a:hover{color:var(--acc2)}
 .fnote{border-top:1px solid #1b232c;padding-top:18px;margin-top:20px;font-size:12.5px;color:#6b7681;line-height:1.65}
 a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.callbar{display:none}
+@media(max-width:820px){
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--deep2);color:#fff;align-items:center;justify-content:center;gap:10px;padding:13px;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 -4px 18px rgba(0,0,0,.28)}
+ body{padding-bottom:56px}
+}
 </style>
 <style>
 :root{--deep:#14170f;--deep2:#242a1b;--acc:#7a8c3f;--acc2:#c2d47a}
@@ -162,12 +168,12 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 </style>
 
 <div class="demobar">CONCEPT DEMONSTRATION &mdash; built by <b>AG1 Consulting</b> for Josh Hildebrandt &middot; not a live page</div>
-<div class="urg">Planning site work in East Texas? Call <a href="tel:9034800158"><b>(903) 480-0158</b></a> &mdash; talk it through before you commit</div>
+<div class="urg">Planning site work in East Texas? Call <a href="tel:+19034800158"><b>(903) 480-0158</b></a> &mdash; talk it through before you commit</div>
 
 <nav><div class="wrap navin">
   <div class="logo">Stark <span>Services &amp; Development</span></div>
   <div class="navl"><a href="#ladder">What We Do</a><a href="#how">How It Runs</a><a href="#gal">Recent Work</a><a href="#faq">FAQ</a><a href="#areas">Service Area</a></div>
-  <a class="call" href="tel:9034800158">
+  <a class="call" href="tel:+19034800158">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
     (903) 480-0158</a>
 </div></nav>
@@ -369,13 +375,13 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 <div class="cta2 plate" style="background-image:url('https://starkservicesanddevelopment.com/wp-content/uploads/2025/12/concrete-team-768x432.png')"><div class="wrap">
   <h2>Tell us what the property needs to become</h2>
   <p>If the order of work is wrong, we will say so before anybody spends anything.</p>
-  <a class="call" href="tel:9034800158">Call (903) 480-0158</a>
+  <a class="call" href="tel:+19034800158">Call (903) 480-0158</a>
 </div></div>
 
 <footer><div class="wrap">
   <div class="fgrid">
     <div><h4>Stark Services and Development</h4><p style="margin-bottom:8px">Palestine, Texas</p>
-      <a href="tel:9034800158">(903) 480-0158</a></div>
+      <a href="tel:+19034800158">(903) 480-0158</a></div>
     <div><h4>Land Services</h4><a href="#ladder">Underbrush mulching</a><a href="#ladder">Land clearing &amp; ponds</a><a href="#ladder">Dirt work &amp; pads</a></div>
     <div><h4>Construction</h4><a href="#ladder">Concrete</a><a href="#ladder">Metal buildings</a><a href="#ladder">Homes &amp; barndominiums</a></div>
     <div><h4>Area</h4><a href="#areas">Palestine</a><a href="#areas">Athens</a><a href="#areas">Jacksonville</a></div>
@@ -403,7 +409,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
   </div>
 </div></footer>
 
-<a class="stick" href="tel:9034800158">Call (903) 480-0158</a>
+<a class="stick" href="tel:+19034800158">Call (903) 480-0158</a>
 
 <script>
 function q(e){e.preventDefault();
@@ -423,3 +429,5 @@ function q(e){e.preventDefault();
   o.innerHTML='<b>We can look at this.</b>Smaller scope, so it goes into the normal schedule rather than the project list. Worth knowing that clearing and grading often uncover the drainage problem that was going to cost you later.'+area;}
  o.scrollIntoView({behavior:'smooth',block:'nearest'});return false;}
 </script>
+
+<a class="callbar" href="tel:+19034800158">&#9742; Call (903) 480-0158</a>
